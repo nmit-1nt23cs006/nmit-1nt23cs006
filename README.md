@@ -23,7 +23,7 @@ I’m a computer science student at **NMIT Bengaluru** (Class of 2027) and a web
 <p>
   <a href="https://github.com/nmit-1nt23cs006/ML_Based_Phishing_URL_Detector"><img align="left" src="./assets/shield.svg" alt="" width="62" height="52"></a>
   <strong><a href="https://github.com/nmit-1nt23cs006/ML_Based_Phishing_URL_Detector">PhishGuard</a></strong> &nbsp;·&nbsp; <a href="https://ml-based-phishing-url-detector.vercel.app">Try it ↗</a><br>
-  Would you click that link? See if the model agrees.
+  Got a suspicious link? Check for signs of a scam before you click.
 </p>
 
 <p>
