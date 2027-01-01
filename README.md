@@ -12,6 +12,12 @@ I built Loopnotes so you can ask a question in your own words and jump to the mo
 ## Featured projects
 
 <p>
+  <a href="https://github.com/nmit-1nt23cs006/llm-fortress"><img align="left" src="./assets/fortress.svg" alt="" width="62" height="52"></a>
+  <strong><a href="https://github.com/nmit-1nt23cs006/llm-fortress">LLM Fortress</a></strong> &nbsp;·&nbsp; <a href="https://github.com/nmit-1nt23cs006/llm-fortress#quick-start">Play locally ↗</a><br>
+  You have ten tries to make a chatbot spill a secret. How far can you get across five defense levels?
+</p>
+
+<p>
   <a href="https://github.com/nmit-1nt23cs006/DSA-revision-RAG"><img align="left" src="./assets/loop.svg" alt="" width="62" height="52"></a>
   <strong><a href="https://github.com/nmit-1nt23cs006/DSA-revision-RAG">Loopnotes</a></strong> &nbsp;·&nbsp; <a href="https://dsa-revision-rag.vercel.app">Try it ↗</a><br>
   Revising DSA? Ask a question and jump to the answer in the lecture.
