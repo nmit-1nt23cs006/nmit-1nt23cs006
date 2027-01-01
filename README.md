@@ -35,12 +35,4 @@ I’m a computer science student at **NMIT Bengaluru** (Class of 2027) and a web
 
 ## Tech stack
 
-<img src="./assets/python.svg" alt="Python" height="30">
-<img src="./assets/cpp.svg" alt="C++" height="30">
-<img src="./assets/javascript.svg" alt="JavaScript" height="30">
-<img src="./assets/flask.svg" alt="Flask" height="30">
-<img src="./assets/numpy.svg" alt="NumPy" height="30">
-<img src="./assets/sqlite.svg" alt="SQLite" height="30">
-<img src="./assets/kafka.svg" alt="Kafka" height="30">
-<img src="./assets/spark.svg" alt="Spark" height="30">
-<img src="./assets/git.svg" alt="Git" height="30">
+<img src="./assets/tech-stack.svg" alt="Python, C++, JavaScript, Flask, NumPy, SQLite, Kafka, Spark, Git" width="100%">
