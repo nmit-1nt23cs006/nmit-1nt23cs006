@@ -1,6 +1,8 @@
 <img src="./assets/horizon.png" width="100%" alt="Abhinav Gupta — Backend and applied AI. Solving problems. Creating impact.">
 
-I’m a computer science student at **NMIT Bengaluru** (Class of 2027) and a web developer for **STUDSAT**, our satellite club. I’m looking for software engineering roles focused on backend systems and AI.
+**What if you could hit Ctrl+F on a video lecture?**
+
+I built Loopnotes so you can ask a question in your own words and jump to the moment it’s explained. To explore how search works under the hood, I also built a vector database from scratch in C++.
 
 <a href="https://portfolio-nu-smoky-34.vercel.app"><img src="./assets/portfolio.svg" alt="Portfolio" height="34"></a>
 <a href="https://linkedin.com/in/abhinav-gupta99109"><img src="./assets/linkedin.svg" alt="LinkedIn" height="34"></a>
