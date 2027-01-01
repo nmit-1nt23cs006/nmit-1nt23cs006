@@ -7,6 +7,7 @@ I built Loopnotes so you can ask a question in your own words and jump to the mo
 <a href="https://portfolio-nu-smoky-34.vercel.app"><img src="./assets/portfolio.svg" alt="Portfolio" height="34"></a>
 <a href="https://linkedin.com/in/abhinav-gupta99109"><img src="./assets/linkedin.svg" alt="LinkedIn" height="34"></a>
 <a href="https://github.com/nmit-1nt23cs006?tab=repositories"><img src="./assets/repos.svg" alt="8 public repos" height="34"></a>
+<a href="./Abhinav_Gupta_Resume%20%2811%29.pdf"><img src="https://img.shields.io/badge/Resume-View%20PDF-2563EB?style=for-the-badge&logo=readme&logoColor=white" alt="View Resume" height="34"></a>
 
 ## Featured projects
 
